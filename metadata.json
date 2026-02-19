@@ -1,0 +1,8 @@
+{
+  "name": "GuardianPulse - Emergency SOS",
+  "description": "A life-saving emergency response application that instantly alerts contacts and locates nearby hospitals using AI-powered mapping and first-aid guidance.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
